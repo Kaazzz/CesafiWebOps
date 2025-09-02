@@ -120,9 +120,6 @@ Our website will embody a **modern esports-inspired aesthetic** that balances **
 - **Team highlights** – group photos, candid celebrations.  
 - **Volunteer/community shots** – smiling, engaged, authentic.  
 
-### Video Integration  
-- Embed highlight reels with **play overlay button**.  
-- Autoplay muted only if background-style; otherwise, user-triggered.  
 
 ### Volunteer Photos  
 - Default circular avatar if no profile photo.  
